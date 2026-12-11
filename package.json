@@ -42,7 +42,7 @@
   },
   "dependencies": {
     "vis-network": "~10.1.0",
-    "vis-timeline": "~8.5.0"
+    "vis-timeline": "~8.6.0"
   },
   "peerDependencies": {
     "@egjs/hammerjs": "^2.0.0",
