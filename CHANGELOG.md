@@ -1,4 +1,39 @@
 
+## [6.0.2](https://github.com/visjs/ngx-vis/compare/v6.0.1...v6.0.2) (2026-12-14)
+
+### Bug Fixes
+
+* **deps:** Update vis ([cb8b40e](https://github.com/visjs/ngx-vis/commit/cb8b40e06bfe8e52ac643b7a2f511060ecf95f6d))
+
+
+
+### Dependency Updates
+
+* **deps:** Update node.js to v26 ([9b5f98a](https://github.com/visjs/ngx-vis/commit/9b5f98a85df9d9f789e645f00353ab17e8946a27))
+
+* **deps:** Update peer-deps ([40cae73](https://github.com/visjs/ngx-vis/commit/40cae7350bef78f43f9163a9755e2912896cf800))
+
+* **deps:** Update karma + jasmine to v7 ([1953066](https://github.com/visjs/ngx-vis/commit/1953066deaaeb8356a0f59e8249671fe2392c290))
+
+* **deps:** Fix jasmine + karma version conflict ([27bda21](https://github.com/visjs/ngx-vis/commit/27bda2141a35a6009e61d9ff1142ba3a397a80a3))
+
+* **deps:** Update dependency @types/node to v26.6.10 ([abfe267](https://github.com/visjs/ngx-vis/commit/abfe2670dacc903094ef6da4d182508697a199fe))
+
+* **deps:** Update angular to v22.3.2 ([018f98c](https://github.com/visjs/ngx-vis/commit/018f98c4dddf3227c238c69841fa734d7473417b))
+
+* **deps:** Update angular to v22.3.1 ([6382366](https://github.com/visjs/ngx-vis/commit/6382366998b46b7300c20d33e25cb505bdc99842))
+
+* **deps:** Update angular ([7832065](https://github.com/visjs/ngx-vis/commit/78320654a7100b582ec9a8193325742f7ed0f2e6))
+
+* **deps:** Update dependency @types/node to v26.6.11 ([f90cf68](https://github.com/visjs/ngx-vis/commit/f90cf680c5f953954f9e9d44f930f2a2a406c1e6))
+
+* **deps:** Update dependency rimraf to v6.1.5 ([8d4b916](https://github.com/visjs/ngx-vis/commit/8d4b91601315fc83dbc13f9c8b5fba0e184aa202))
+
+* **deps:** Update dependency @types/node to v26.6.12 ([68029c7](https://github.com/visjs/ngx-vis/commit/68029c7d300f6fc303c0d18dd25a0e0cf07fc3a3))
+
+
+
+
 ## [6.0.1](https://github.com/visjs/ngx-vis/compare/v6.0.0...v6.0.1) (2026-11-25)
 
 ### Dependency Updates
