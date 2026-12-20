@@ -1,4 +1,25 @@
 
+## [6.0.3](https://github.com/visjs/ngx-vis/compare/v6.0.2...v6.0.3) (2026-12-20)
+
+### Bug Fixes
+
+* **deps:** Update vis ([b63dcc3](https://github.com/visjs/ngx-vis/commit/b63dcc37a7d38c71b1e4f1a8b4852e2e8372ddd4))
+
+
+
+### Dependency Updates
+
+* **deps:** Update dependency puppeteer to v26 ([b5e5d39](https://github.com/visjs/ngx-vis/commit/b5e5d39e049b72ee2ed459b863a5cc5cdf4fd381))
+
+* **deps:** Update commitlint to v21.3.0 ([c4a3b12](https://github.com/visjs/ngx-vis/commit/c4a3b1242e71606f46f1d3fc4741a2d27fd61873))
+
+* **deps:** Update angular to v22.3.2 ([ee983e9](https://github.com/visjs/ngx-vis/commit/ee983e9429380dab728377312c877c3f86ad60e6))
+
+* **deps:** Update dependency puppeteer to v26.3.0 ([fe2f570](https://github.com/visjs/ngx-vis/commit/fe2f570e563bf771b8ad1af5dc9853ed5102c3e8))
+
+
+
+
 ## [6.0.2](https://github.com/visjs/ngx-vis/compare/v6.0.1...v6.0.2) (2026-12-14)
 
 ### Bug Fixes
