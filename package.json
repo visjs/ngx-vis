@@ -42,7 +42,7 @@
   },
   "dependencies": {
     "vis-network": "~10.3.0",
-    "vis-timeline": "~8.6.0"
+    "vis-timeline": "~8.8.0"
   },
   "peerDependencies": {
     "@egjs/hammerjs": "^2.0.0",
@@ -91,7 +91,7 @@
     "tslib": "^2.8.0",
     "typescript": "~6.0.0",
     "vis-data": "^8.0.0",
-    "vis-util": "~6.0.0",
+    "vis-util": "~6.1.0",
     "zone.js": "~0.16.0"
   },
   "repository": {
