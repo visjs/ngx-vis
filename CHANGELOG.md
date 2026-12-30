@@ -1,4 +1,27 @@
 
+## [6.0.4](https://github.com/visjs/ngx-vis/compare/v6.0.3...v6.0.4) (2026-12-30)
+
+### Bug Fixes
+
+* **deps:** Update vis ([5a851f9](https://github.com/visjs/ngx-vis/commit/5a851f9d4752dcf3e753e7b5a7e0941bc4e4315b))
+
+
+
+### Dependency Updates
+
+* **deps:** Update dependency vis-timeline to v8.6.3 ([4337acb](https://github.com/visjs/ngx-vis/commit/4337acbe1333fcd35acfc30d54935bbe833f4b71))
+
+* **deps:** Update dependency rimraf to v6.1.6 ([6c286c1](https://github.com/visjs/ngx-vis/commit/6c286c1407e00f5dab4c500d4bc54d1e85c99260))
+
+* **deps:** Update dependency vis-network to v10.3.1 ([bfb3bbd](https://github.com/visjs/ngx-vis/commit/bfb3bbd496e56ffe801ebb8ff44bc0432d996040))
+
+* **deps:** Update vis ([a256f6c](https://github.com/visjs/ngx-vis/commit/a256f6c0004149070478b78c83852ab435baff58))
+
+* **deps:** Update dependency rimraf to v6.1.7 ([db2eba9](https://github.com/visjs/ngx-vis/commit/db2eba99c9cac009e0b73afdcf60ceab970755b6))
+
+
+
+
 ## [6.0.3](https://github.com/visjs/ngx-vis/compare/v6.0.2...v6.0.3) (2026-12-20)
 
 ### Bug Fixes
